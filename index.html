@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhavana S N — Backend Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scanline"></div>
+
+<nav>
+  <div class="logo">bhavana<span>.dev</span></div>
+  <div class="nav-links">
+    <a href="#about">about</a>
+    <a href="#experience">experience</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">projects</a>
+    <a href="#contact">contact</a>
+  </div>
+  <div class="nav-status"><span class="dot"></span>available for hire</div>
+</nav>
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">backend engineer · bangalore, in</div>
+      <h1>Bhavana S N<br>builds <span class="hl">backends</span><br>that don't fall over.</h1>
+      <p class="hero-sub">Java &amp; Spring Boot developer at <strong>Tata Consultancy Services</strong>, currently shipping insurance-grade backend systems — REST APIs, transaction-safe data flows, and the unglamorous reliability work that keeps production calm at 2am.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">view projects →</a>
+        <a href="#contact" class="btn btn-ghost">get in touch</a>
+      </div>
+    </div>
+
+    <div class="terminal">
+      <div class="term-bar">
+        <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
+        <span class="term-title">bhavana@portfolio:~</span>
+      </div>
+      <div class="term-body">
+        <div class="term-line"><span class="prompt">❯</span> curl <span class="path">/api/v1/bhavana</span></div>
+        <div id="term-output"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="endpoint reveal"><span class="verb verb-get">GET</span> /about</div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <h2>// who's behind the commits</h2>
+      <p>I'm a <strong>Java developer with 2 years of experience</strong> designing backend components, REST API flows, and service integrations — mostly with <strong>Spring Boot</strong> and <strong>Spring Data JPA</strong>.</p>
+      <p>At TCS, I work on business-critical insurance workflows where data consistency isn't optional — integrating external banking and government systems, building batch pipelines for CSV/JSON ingestion, and chasing down production issues until the root cause actually goes away.</p>
+      <p>Outside of work tickets, I've solved <strong>150+ DSA problems</strong> across LeetCode and other platforms, and I hold a <strong>B10X certification</strong> in AI implementation &amp; prompt engineering.</p>
+    </div>
+    <div class="stat-grid reveal">
+      <div class="stat-card"><div class="stat-num">2+</div><div class="stat-label">years experience</div></div>
+      <div class="stat-card"><div class="stat-num">150+</div><div class="stat-label">DSA problems solved</div></div>
+      <div class="stat-card"><div class="stat-num">4</div><div class="stat-label">awards at TCS</div></div>
+      <div class="stat-card"><div class="stat-num">B.Tech</div><div class="stat-label">2019 – 2023</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="endpoint reveal"><span class="verb verb-get">GET</span> /experience</div>
+  <h2 class="reveal">// where the work happens</h2>
+  <div class="exp-card reveal">
+    <div class="exp-head">
+      <div>
+        <div class="exp-role">Assistant System Engineer — Software Engineer</div>
+        <div class="exp-company">Tata Consultancy Services</div>
+      </div>
+      <div class="exp-meta">May 2024 — Present<br>Bangalore</div>
+    </div>
+    <ul class="exp-list">
+      <li>Developed and maintained backend services using <strong>Java, Spring Boot, and Spring Data JPA</strong>, supporting business-critical insurance workflows with high reliability and data consistency.</li>
+      <li>Built <strong>RESTful API endpoints</strong> integrated with MySQL databases using Spring Data JPA.</li>
+      <li>Integrated external banking and government systems using <strong>Spring RestClient</strong> — secure API calls, authentication flows, and response mapping.</li>
+      <li>Developed backend file-processing and batch workflows for <strong>CSV and JSON ingestion</strong>, validation, and data processing.</li>
+      <li>Worked with <strong>Oracle SQL</strong> for backend data modeling, query optimization, and transactional operations.</li>
+      <li>Ensured reliability through strong transaction management, reusable validation layers, and centralized exception handling.</li>
+      <li>Investigated and resolved production issues using logs and monitoring data — root cause first, stable fixes second.</li>
+      <li>Containerized services with <strong>Docker</strong>, contributed to <strong>CI/CD pipelines in Jenkins</strong>, documented APIs with <strong>Swagger</strong>, and maintained quality with <strong>JUnit &amp; Mockito</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="endpoint reveal"><span class="verb verb-get">GET</span> /skills</div>
+  <h2 class="reveal">// the stack</h2>
+  <div class="skills-grid">
+    <div class="skill-cat reveal">
+      <div class="skill-cat-title">LANGUAGES</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Java</span><span class="skill-tag">JavaScript</span><span class="skill-tag">SQL</span><span class="skill-tag">HTML</span><span class="skill-tag">CSS</span><span class="skill-tag">React</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal">
+      <div class="skill-cat-title">FRAMEWORKS &amp; LIBRARIES</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Spring Boot</span><span class="skill-tag">Spring Security</span><span class="skill-tag">Spring Data JPA</span><span class="skill-tag">Spring Batch</span><span class="skill-tag">Hibernate</span><span class="skill-tag">REST APIs</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal">
+      <div class="skill-cat-title">DATABASES</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Oracle SQL</span><span class="skill-tag">MongoDB</span><span class="skill-tag">MySQL</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal">
+      <div class="skill-cat-title">BACKEND CONCEPTS</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Collections</span><span class="skill-tag">Multithreading</span><span class="skill-tag">Concurrency</span><span class="skill-tag">Streams API</span><span class="skill-tag">OOPS</span><span class="skill-tag">SOLID</span><span class="skill-tag">Microservices</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal">
+      <div class="skill-cat-title">TESTING &amp; DOCS</div>
+      <div class="skill-tags">
+        <span class="skill-tag">JUnit</span><span class="skill-tag">Mockito</span><span class="skill-tag">Postman</span><span class="skill-tag">Swagger</span>
+      </div>
+    </div>
+    <div class="skill-cat reveal">
+      <div class="skill-cat-title">DEVOPS &amp; TOOLS</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Docker</span><span class="skill-tag">Jenkins</span><span class="skill-tag">Git</span><span class="skill-tag">Maven</span><span class="skill-tag">AWS (EC2, S3)</span><span class="skill-tag">VS Code</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="endpoint reveal"><span class="verb verb-post">POST</span> /projects</div>
+  <h2 class="reveal">// things I've shipped</h2>
+  <div class="project-card reveal">
+    <div class="project-top">
+      <span>personal-finance-tracker / main</span>
+      <span>full-stack</span>
+    </div>
+    <div class="project-body">
+      <div class="project-title">Personal Finance Tracker</div>
+      <p class="project-desc">A full-stack financial management system for transaction processing and real-time budget tracking. Spring Boot + Spring Data JPA handle the backend logic, MySQL persists relational data, and a React dashboard visualizes spending as it happens.</p>
+      <div class="project-stack">
+        <span class="stack-pill">Spring Boot</span>
+        <span class="stack-pill">Spring Data JPA</span>
+        <span class="stack-pill">MySQL</span>
+        <span class="stack-pill">React</span>
+      </div>
+      <div class="response-block">{ "status": <span class="response-status">200</span>, "feature": "real-time expense visualization", "persistence": "relational (MySQL)" }</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="endpoint reveal" style="margin-bottom:24px;"><span class="verb verb-post">POST</span> /contact</div>
+    <h2 class="reveal">// let's build something reliable</h2>
+    <p class="contact-sub reveal">Open to backend &amp; full-stack roles. The fastest way to reach me is email — I respond like a well-tuned webhook, promptly and without retries needed.</p>
+    <div class="contact-links reveal">
+      <a href="mailto:bhavanasn152002@gmail.com" class="btn btn-primary">✉ bhavanasn152002@gmail.com</a>
+      <a href="https://www.linkedin.com/in/bhavana-s-n-2aa44521b" class="btn btn-ghost">LinkedIn ↗</a>
+      <a href="https://github.com/bhavanaZoro" class="btn btn-ghost">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="dot"></span> built by Bhavana S N · Bangalore, India · status: 200 OK
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
